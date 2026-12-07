@@ -1,0 +1,68 @@
+---
+title: '55 tok/s en una Radeon: el parche que acelera llama.cpp'
+description: '¿Os han dicho que una tarjeta AMD puede acelerar llama.cpp? En este vídeo despiece de llama-cpp-rdna-boosts, el parche comunitario que lleva el prefill de 700 a'
+pubDate: 2026-12-07
+lang: es
+videoId: 'B8pyk8136XQ'
+videoUrl: 'https://www.youtube.com/watch?v=B8pyk8136XQ'
+duration: ''
+image: 'https://i.ytimg.com/vi/B8pyk8136XQ/hqdefault.jpg'
+color: '#ff6a00'
+tags: ['youtube', 'nramosdev', 'ia', 'análisis']
+---
+
+## TL;DR
+
+**55 tok/s en una Radeon: el parche que acelera llama.cpp**
+
+¿Os han dicho que una tarjeta AMD puede acelerar llama.cpp? En este vídeo despiece de llama-cpp-rdna-boosts, el parche comunitario que lleva el prefill de 700 a 1300 tok/s y la generación de 35 a 55 tok/s en una Radeon AI PRO R9700. Pero ojo: no todo es tan brillante como parece, y el propio repositorio muestra que el decodado MTP puede bajar un 14 %. ¿Merece la pena cambiar de llama.cpp vanilla a rdna-boosts? Contadme en los comentarios.
+
+## Capítulos del vídeo
+
+- **00:00** — TARJETA RADEON Y TERMINAL
+- **00:51** — 55 TOK/S
+- **01:35** — UN PARCHE PARA LLAMA.CPP
+- **02:28** — YO PENSABA SOLO NVIDIA
+- **03:12** — LA VERSIÓN MÁS FUERTE
+- **03:52** — PERO HAY UN PERO
+- **04:27** — PRIMER BLOQUE: LOS NÚMEROS
+- **04:58** — QUIÉN MIDIÓ LOS NÚMEROS
+- **05:36** — EL LÍMITE DEL PRIMER BLOQUE
+- **06:13** — MATIZ DE LA FUENTE
+- **06:44** — SEGUNDO BLOQUE: SOLO RDNA 4
+- **07:23** — QUIÉN MIDIÓ LAS ARQUITECTURAS
+
+## El contexto
+
+**DATOS CLAVE**
+
+## Análisis
+
+- Parche comunitario para llama.cpp, no un fork divergente (stew675/llama-cpp-rdna-boosts)
+
+- 19 parches sobre commit pinned de llama.cpp (919794500), resincronía semanal
+
+- Prefill: 700 → 1300 TOK/S (+86 %); Generación: 35 → 55 TOK/S (+57 %) en R9700 eGPU
+
+## Puntos clave
+
+- Ver datos y cifras en el vídeo: https://www.youtube.com/watch?v=B8pyk8136XQ
+- Investigación previa documentada en el pipeline de vídeo (research.md del proyecto)
+- Fuentes primarias listadas a continuación
+
+## Fuentes
+
+- [devnull.land — AMD-specific fork de llama.cpp](https://devnull.land/amd-specific-llama-cpp)
+- [GitHub stew675/llama-cpp-rdna-boosts](https://github.com/stew675/llama-cpp-rdna-boosts)
+- [GitHub issue #30 — benchmark de 15 parches](https://github.com/stew675/llama-cpp-rdna-boosts/issues/30)
+- [GitHub issue #214 — RDNA2 RX 6700 XT](https://github.com/stew675/llama-cpp-rdna-boosts/issues/214)
+- [Phoronix — Radeon AI PRO R9700 review](https://www.phoronix.com/review/amd-radeon-ai-pro-r9700)
+- [Reddit r/ROCm — llama.cpp boosts for RDNA3+](https://www.reddit.com/r/ROCm/comments/1vo9kxi/llamacpp_boosts_for_rdna3)
+
+## Conclusión
+
+- Decodado MTP baja 14 % con el set completo (40,18 vs 46,52 TOK/S)
+
+---
+
+*Artículo generado automáticamente desde el vídeo publicado en [nramosdev](https://www.youtube.com/@nramosdev). Cada número citado proviene de la investigación verificada del pipeline.*
