@@ -1,0 +1,63 @@
+---
+title: '748B en una sola RTX 4090: DeepSeek-V4.1-Flash sin modificar'
+description: 'Axel Labs ha ejecutado DeepSeek-V4.1-Flash-1017, un modelo de 748B de parámetros, en una única RTX 4090 de 24 GB. Estos son los números reales y sus límites.'
+pubDate: 2026-12-23
+lang: es
+videoId: 'QP5tMmIUlIw'
+videoUrl: 'https://www.youtube.com/watch?v=QP5tMmIUlIw'
+duration: ''
+image: 'https://i.ytimg.com/vi/QP5tMmIUlIw/hqdefault.jpg'
+color: '#ff6a00'
+tags: ['youtube', 'nramosdev', 'ia', 'análisis']
+---
+
+## TL;DR
+
+**748B en una sola RTX 4090: DeepSeek-V4.1-Flash sin modificar**
+
+Axel Labs ha ejecutado DeepSeek-V4.1-Flash-1017, un modelo de 748B de parámetros, en una única RTX 4090 de 24 GB. Estos son los números reales y sus límites.
+
+## Capítulos del vídeo
+
+- **0:00** — Apertura: 748B en una RTX 4090
+- **0:51** — La release oficial: 510,3 GB en disco
+- **1:38** — El setup: una RTX 4090 de 24 GB y 22,7 GB en uso
+- **2:20** — El requisito real: 468,1 GB de RAM host
+- **3:01** — Pesos FP8 y MXFP4 sin re-quantizar
+- **3:42** — El run principal: 6.862 tokens en 91,61 s
+- **4:27** — Latencia: 4,50 s hasta el primer token
+- **5:00** — Prompts cortos: 18 peticiones a 42,81 tok/s
+- **5:34** — Demostración reproducible con recibos abiertos
+- **6:16** — No es un PC doméstico estándar
+- **6:52** — Sin re-quantización no hay cifra de compresión
+- **7:24** — Inferencia en hardware de consumo: la barrera se mueve a la RAM
+
+## El contexto
+
+En este vídeo analizo el run completo: un modelo oficial de 510,3 GB con pesos FP8 y MXFP4, ejecutado sin re-quantizar sobre una tarjeta gráfica de consumo. El run principal generó 6.862 tokens en 91,61 segundos, con 78,76 tok/s de decodificación, 74,91 tok/s end-to-end y 4,50 s hasta el primer token. Una segunda prueba con 18 peticiones cortas promedió 42,81 tok/s. El límite real no es la GPU: es la memoria del sistema, 468,1 GB de RAM host.
+
+## Análisis
+
+DATOS CLAVE
+
+• Modelo: deepseek-ai/DeepSeek-V4.1-Flash-1017, 748B parámetros, 510,3 GB de release oficial
+
+• Pesos FP8 + MXFP4 sin re-quantizar, con los 52 archivos del manifiesto verificados con SHA-256
+
+## Puntos clave
+
+- Ver datos y cifras en el vídeo: https://www.youtube.com/watch?v=QP5tMmIUlIw
+- Investigación previa documentada en el pipeline de vídeo (research.md del proyecto)
+- Fuentes primarias listadas a continuación
+
+## Fuentes
+
+- [Axel Labs — Unmodified 748B DeepSeek-V4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)
+
+## Conclusión
+
+• GPU: 1× NVIDIA GeForce RTX 4090 de 24 GB (22,7 GB en uso); los otros tres GPU, inactivos
+
+---
+
+*Artículo generado automáticamente desde el vídeo publicado en [nramosdev](https://www.youtube.com/@nramosdev). Cada número citado proviene de la investigación verificada del pipeline.*
