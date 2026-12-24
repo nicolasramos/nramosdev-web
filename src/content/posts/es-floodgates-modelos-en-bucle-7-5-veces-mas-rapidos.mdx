@@ -1,0 +1,65 @@
+---
+title: 'Floodgates: modelos en bucle 7,5 veces más rápidos'
+description: '¿Os han dicho que el mismo modelo de lenguaje puede ir siete veces y media más rápido sin un segundo modelo aparte? En este vídeo desgloso Floodgates, el método'
+pubDate: 2026-12-23
+lang: es
+videoId: 'frxlXWbxqSE'
+videoUrl: 'https://www.youtube.com/watch?v=frxlXWbxqSE'
+duration: ''
+image: 'https://i.ytimg.com/vi/frxlXWbxqSE/hqdefault.jpg'
+color: '#ff6a00'
+tags: ['youtube', 'nramosdev', 'ia', 'análisis']
+---
+
+## TL;DR
+
+**Floodgates: modelos en bucle 7,5 veces más rápidos**
+
+¿Os han dicho que el mismo modelo de lenguaje puede ir siete veces y media más rápido sin un segundo modelo aparte? En este vídeo desgloso Floodgates, el método de EPFL, Universidad de Maryland y KAIST publicado el 25-nov-2026 en arXiv 2611.33896: cómo el bucle superficial de un modelo en bucle redacta varios tokens en paralelo y el bucle profundo los verifica, hasta 7,5 veces más rápido sin perder calidad, con 61 millones de parámetros entrenados frente a los 278 de DFlash o los 210 de EAGLE. ¿Merece la pena probarlo si ya usáis Ouro, Huginn o Recurrent Llama?
+
+## Capítulos del vídeo
+
+- **00:00** — Mismo modelo, 7 veces
+- **00:45** — 7,5 veces más rápido
+- **01:34** — Sin segundo modelo
+- **02:15** — Mi escepticismo superado
+- **02:58** — La especulativa clásica funciona
+- **03:47** — Los baselines son fuertes
+- **04:28** — Bucle superficial redacta
+- **05:11** — Lossless, sin pérdida
+- **05:57** — Solo modelos en bucle
+- **06:43** — 61M frente a 278M
+- **07:35** — El propio modelo redacta
+- **08:11** — 5,48 veces en GSM8K
+
+## El contexto
+
+**DATOS CLAVE**
+
+## Análisis
+
+- 7,5 veces: aceleración máxima de Floodgates en Recurrent TinyLlama con decodificación greedy, en una NVIDIA A100 de 80 GB, batch 1 (arXiv 2611.33896)
+
+- 7 modelos, 5 benchmarks: Ouro 1.4B, Ouro 2.6B, Recurrent Llama 3.2, TinyLlama, Huginn 3.5B; GSM8K, MATH 500, HumanEval plus, MBPP plus, BBH
+
+- 61 millones de parámetros entrenados en Floodgates, frente a los 278 de DFlash y los 210 de EAGLE de cuatro capas
+
+## Puntos clave
+
+- Ver datos y cifras en el vídeo: https://www.youtube.com/watch?v=frxlXWbxqSE
+- Investigación previa documentada en el pipeline de vídeo (research.md del proyecto)
+- Fuentes primarias listadas a continuación
+
+## Fuentes
+
+- [Looped Models are Fast Multi-Token Predictors (arXiv)](https://arxiv.org/abs/2611.33896)
+- [Floodgates en GitHub](https://github.com/MisakiTaro0414/floodgates)
+- [Floodgates en Hugging Face](https://huggingface.co/MisakiTaro0414/floodgates)
+
+## Conclusión
+
+- 5,48 veces en GSM8K con Ouro 1.4B, superando a DFlash (4,32x) y EAGLE (3,70x)
+
+---
+
+*Artículo generado automáticamente desde el vídeo publicado en [nramosdev](https://www.youtube.com/@nramosdev). Cada número citado proviene de la investigación verificada del pipeline.*
