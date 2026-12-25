@@ -1,0 +1,67 @@
+---
+title: 'China ya no puede comprar los mejores chips de Nvidia: su plan B'
+description: 'MiniMax rediseña M4 para el Ascend 950DT y DeepSeek ya sirve V4.1-Flash en producción sobre chips de Huawei. ¿Se puede sustituir a Nvidia con silicio propio?'
+pubDate: 2026-12-25
+lang: es
+videoId: 'cPE-lH42acY'
+videoUrl: 'https://www.youtube.com/watch?v=cPE-lH42acY'
+duration: ''
+image: 'https://i.ytimg.com/vi/cPE-lH42acY/hqdefault.jpg'
+color: '#ff6a00'
+tags: ['youtube', 'nramosdev', 'ia', 'análisis']
+---
+
+## TL;DR
+
+**China ya no puede comprar los mejores chips de Nvidia: su plan B**
+
+MiniMax rediseña M4 para el Ascend 950DT y DeepSeek ya sirve V4.1-Flash en producción sobre chips de Huawei. ¿Se puede sustituir a Nvidia con silicio propio?
+
+## Capítulos del vídeo
+
+- **00:00** — MiniMax M4, sin una línea de NVIDIA
+- **00:40** — 144 GB frente a 288 GB
+- **01:18** — ¿Puede China sola?
+- **01:48** — Yo era escéptico
+- **02:22** — El argumento fuerte: un millón de Ascend
+- **03:03** — DeepInfer ya sirve en producción
+- **03:44** — MSA2 y MFlashKV: el modelo hecho al chip
+- **04:24** — 1.589 tokens por segundo por chip
+- **05:08** — Sin prueba independiente
+- **05:46** — El 3x no es un cara a cara
+- **06:22** — SMIC al 97,3 %
+- **07:05** — Nvidia 34 %, Huawei 28 %
+
+## El contexto
+
+El 4 de diciembre de 2026 MiniMax presentó M4, un modelo de 2,74 billones de parámetros (66.000 millones activos) optimizado para el Ascend 950DT de Huawei: 144 GB de memoria y 2 PFLOPS FP4, frente a 288 GB y 15 PFLOPS del GB300 de Nvidia. Para entrar en la mitad de la memoria, su atención MSA2 y su sistema MFlashKV recortan la caché KV 4x por token y dan 4,48x en prefill y 8x en decode, según su blog; con 100 tokens/s por usuario declara 1.589 tokens/s por chip. DeepSeek publicó DeepInfer (Apache 2.0) el 1 de diciembre y sirve V4.1-Flash (MIT, 763.000 millones) sobre Ascend 950DT. El techo no es el modelo, es la fábrica: SMIC operó al 97,3 % en el Q3 de 2026 y Huawei no da abasto. Analizamos los tres bloques con cifra, fuente y límite, los precios de la API y un veredicto claro.
+
+## Análisis
+
+**DATOS CLAVE**
+
+## Puntos clave
+
+- Ver datos y cifras en el vídeo: https://www.youtube.com/watch?v=cPE-lH42acY
+- Investigación previa documentada en el pipeline de vídeo (research.md del proyecto)
+- Fuentes primarias listadas a continuación
+
+## Fuentes
+
+- [Xataka (22-dic-2026)](https://www.xataka.com/empresas-y-economia/china-no-puede-comprar-mejores-chips-nvidia-asi-que-esta-adaptando-su-ia-a-que-fabrica-casa)
+- [SCMP (21-dic-2026)](https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten)
+- [MiniMax, blog de M4](https://www.minimax.io/blog/m4)
+- [DeepSeek DeepInfer (GitHub)](https://github.com/deepseek-ai/DeepInfer)
+- [DeepSeek, Q&A de despliegue](https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md)
+- [Huawei, keynote de Xu Zhijun](https://www.huawei.com/en/news/2025/9/hc-xu-keynote-speech)
+- [CryptoBriefing (6-dic-2026)](https://cryptobriefing.com/deepseek-minimax-huawei-ascend-chips-ai)
+- [DiarioBitcoin (6-dic-2026)](https://www.diariobitcoin.com/china/deepseek-y-minimax-llevan-los-chips-ascend-de-huawei-a-la-ia-en-produccion)
+- [Nikkei Asia](https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down)
+
+## Conclusión
+
+Un análisis más en el canal. [Suscríbete](https://www.youtube.com/@nramosdev) para no perderte los próximos.
+
+---
+
+*Artículo generado automáticamente desde el vídeo publicado en [nramosdev](https://www.youtube.com/@nramosdev). Cada número citado proviene de la investigación verificada del pipeline.*
