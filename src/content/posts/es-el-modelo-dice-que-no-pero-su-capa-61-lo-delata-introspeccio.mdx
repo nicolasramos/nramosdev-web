@@ -1,0 +1,68 @@
+---
+title: 'El modelo dice que no, pero su capa 61 lo delata: introspección latente en IA'
+description: 'Un modelo dice que no le inyectaron nada; su capa 61 de 64 dice que sí. Un documento de introspección sube la detección del 0,3 % al 39,9 %.'
+pubDate: 2026-12-25
+lang: es
+videoId: '7I5HlaBtKCg'
+videoUrl: 'https://www.youtube.com/watch?v=7I5HlaBtKCg'
+duration: ''
+image: 'https://i.ytimg.com/vi/7I5HlaBtKCg/hqdefault.jpg'
+color: '#ff6a00'
+tags: ['youtube', 'nramosdev', 'ia', 'análisis']
+---
+
+## TL;DR
+
+**El modelo dice que no, pero su capa 61 lo delata: introspección latente en IA**
+
+Un modelo dice que no le inyectaron nada; su capa 61 de 64 dice que sí. Un documento de introspección sube la detección del 0,3 % al 39,9 %.
+
+## Capítulos del vídeo
+
+- **0:00** — El experimento: ¿os inyectaron el concepto de muerte?
+- **0:34** — Las cifras: 0,3 % sin documento, 39,9 % con él
+- **1:19** — La tesis: un centinela interno en 64 capas
+- **1:47** — Mi escepticismo inicial y el paper arXiv 2602.20031
+- **2:23** — Steelman: no es introspección fuerte
+- **2:56** — Más objeciones: persistencia en contexto y modelos que se invierten
+- **3:29** — Bloque 1: la señal está en las capas intermedias
+- **3:59** — La medición: 1,66 bits y precisión del 84 %
+- **4:37** — El límite: desplazamiento de logits, no conciencia
+- **5:09** — Matiz de fuente: Qwen2.5-Coder-32B, un solo montaje
+- **5:43** — Bloque 2: el modelo identifica qué concepto le inyectaron
+- **6:16** — La medición: 0,61 a 1,05 bits y correlación r = 0,68
+
+## El contexto
+
+El paper arXiv 2602.20031 (Pearson-Vogel, Vaněk, Douglas y Kulveit; ACS Research y Universidad Charles, taller de interpretabilidad mecánica de ICML 2026) inyecta un concepto en las activaciones de Qwen2.5-Coder-32B durante el primer turno, retira el steering y pregunta al modelo si se lo inyectaron. Por muestreo lo niega; por dentro, en las capas intermedias, la señal está. El código es abierto (MIT) y el experimento se puede reproducir.
+
+## Análisis
+
+LATENT INTROSPECTION EN DATOS
+
+• Modelo principal: Qwen2.5-Coder-32B-Instruct (64 capas, 32B); inyección en las capas 21-42 con fuerza 20
+
+• Precisión equilibrada: máximo 84 % y mínimo 50,1 %; correlación sensibilidad-información mutua r = 0,68 (p = 0,007)
+
+## Puntos clave
+
+- Ver datos y cifras en el vídeo: https://www.youtube.com/watch?v=7I5HlaBtKCg
+- Investigación previa documentada en el pipeline de vídeo (research.md del proyecto)
+- Fuentes primarias listadas a continuación
+
+## Fuentes
+
+- [arXiv 2602.20031 (v3, 7-nov-2026): Latent Introspection: Models Can Detect Prior Concept Injections](https://arxiv.org/abs/2602.20031)
+- [ICML 2026 (Mechanistic Interpretability Workshop)](https://icml.cc/virtual/2026/79547)
+- [Código (MIT)](https://github.com/acsresearch/latent-introspection-code)
+- [Póster del taller](https://mechinterpworkshop.com/poster-pdfs/660.pdf)
+- [Lindsey (2025), Emergent introspective awareness in large language models](https://transformer-circuits.pub/2025/introspection/index.html)
+- [Vogel (2024), repeng](https://github.com/vgel/repeng)
+
+## Conclusión
+
+• Replicación: Qwen-72B alcanza el 88,6 %; Llama-3.3-70B cae del 75,2 % al 37,9 %
+
+---
+
+*Artículo generado automáticamente desde el vídeo publicado en [nramosdev](https://www.youtube.com/@nramosdev). Cada número citado proviene de la investigación verificada del pipeline.*
